@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện Viết IELTS Writing Task 1: Map</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .lesson-container {
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem;
+            width: 100%;
+            max-width: 900px;
+            margin-top: 20px;
+        }
+        .slide-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        .slide-content {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #4a5568;
+            margin-bottom: 1.5rem;
+        }
+        .interactive-section textarea {
+            width: 100%;
+            min-height: 100px;
+            padding: 1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.75rem;
+            font-size: 1rem;
+            resize: vertical;
+            transition: all 0.2s ease;
+        }
+        .interactive-section textarea:focus {
+            outline: none;
+            border-color: #4299e1;
+            box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.5);
+        }
+        .correct-answer-box {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 0.75rem;
+            margin-top: 1rem;
+            font-weight: 600;
+            line-height: 1.5;
+            display: none;
+        }
+        .button {
+            padding: 0.8rem 1.5rem;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .button:hover:enabled {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        .button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+        .submit-button {
+            background-color: #2563eb;
+            color: white;
+        }
+        .lesson-nav-button {
+            background-color: #48bb78;
+            color: white;
+        }
+        .final-message {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2d3748;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .restart-button {
+            background-color: #f6ad55;
+            color: white;
+            margin-top: 1rem;
+        }
+        .restart-button:hover:enabled {
+            background-color: #ed8936;
+        }
+    </style>
+</head>
+<body>
+    <div class="lesson-container">
+        <h1 class="text-3xl font-extrabold text-center text-gray-800 mb-6">Luyện Viết IELTS Writing Task 1: Map</h1>
+        <p class="text-center text-gray-600 mb-8">Dưới đây là 25 câu hỏi luyện tập. Hãy quan sát quy trình giả định và viết câu trả lời của bạn vào ô trống. Sau khi hoàn thành, nhấn "Nộp bài" để xem đáp án gợi ý.</p>
+
+        <div id="lesson-slides">
+            
+            <div id="slide-0" class="lesson-slide">
+                <h2 class="slide-title">Slide 1: Giới thiệu</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu mở bài cho bản đồ mô tả sự thay đổi của một hòn đảo từ năm 1950 đến hiện tại.</p>
+                    <textarea id="q0-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="0">Nộp bài</button>
+                    <div id="q0-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The maps illustrate the changes that have taken place on a small island between 1950 and the present day.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-1" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 2: Hướng chính</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu Overview: "Nhìn chung, hòn đảo đã trở nên phát triển hơn, với nhiều cơ sở hạ tầng được xây dựng."</p>
+                    <textarea id="q1-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="1">Nộp bài</button>
+                    <div id="q1-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Overall, the island has become significantly more developed, with a lot of new infrastructure added over the period.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-2" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 3: Phía Bắc</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Phía bắc của hòn đảo, một khu rừng đã bị chặt để xây dựng một khu dân cư."</p>
+                    <textarea id="q2-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="2">Nộp bài</button>
+                    <div id="q2-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>In the northern part of the island, a forest was cut down to make way for a residential area.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-3" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 4: Bến cảng</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu miêu tả: "Một bến cảng nhỏ được xây dựng ở phía đông của hòn đảo."</p>
+                    <textarea id="q3-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="3">Nộp bài</button>
+                    <div id="q3-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>A small harbour was constructed on the eastern side of the island.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-4" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 5: Phía Tây</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu so sánh: "Cầu nối hòn đảo với đất liền đã được xây dựng ở phía tây."</p>
+                    <textarea id="q4-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="4">Nộp bài</button>
+                    <div id="q4-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>A bridge connecting the island to the mainland was built in the west.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-5" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 6: Các tòa nhà cũ</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Các tòa nhà cũ ở trung tâm đã được thay thế bằng một khách sạn lớn."</p>
+                    <textarea id="q5-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="5">Nộp bài</button>
+                    <div id="q5-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The old buildings in the centre were replaced by a large hotel.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-6" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 7: Hàng rào</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Một hàng rào đã được xây xung quanh khu dân cư."</p>
+                    <textarea id="q6-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="6">Nộp bài</button>
+                    <div id="q6-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>A fence was built around the residential area.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-7" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 8: Bãi đậu xe</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Một bãi đậu xe mới đã được thêm vào phía nam của hòn đảo."</p>
+                    <textarea id="q7-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="7">Nộp bài</button>
+                    <div id="q7-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>A new car park was added to the southern part of the island.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-8" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 9: Sân chơi</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Một sân chơi cho trẻ em đã được xây dựng gần bến cảng."</p>
+                    <textarea id="q8-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="8">Nộp bài</button>
+                    <div id="q8-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>A playground for children was constructed near the harbour.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-9" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 10: Con đường</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Một con đường mới đã được xây để nối khu dân cư với bến cảng."</p>
+                    <textarea id="q9-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="9">Nộp bài</button>
+                    <div id="q9-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>A new road was built to connect the residential area with the harbour.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-10" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 11: Cây cối</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Một số cây cối đã được trồng xung quanh khách sạn."</p>
+                    <textarea id="q10-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="10">Nộp bài</button>
+                    <div id="q10-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Some trees were planted around the hotel.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-11" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 12: Mở bài (2)</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu mở bài cho một bản đồ mô tả sự thay đổi của một thị trấn từ năm 1990 đến nay.</p>
+                    <textarea id="q11-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="11">Nộp bài</button>
+                    <div id="q11-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The maps illustrate the changes that have taken place in a town between 1990 and the present day.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-12" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 13: Sân bay</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Một sân bay mới đã được xây dựng ở phía bắc của thị trấn."</p>
+                    <textarea id="q12-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="12">Nộp bài</button>
+                    <div id="q12-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>A new airport was built in the northern part of the town.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-13" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 14: Sông</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Con sông chảy qua trung tâm thị trấn đã được mở rộng."</p>
+                    <textarea id="q13-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="13">Nộp bài</button>
+                    <div id="q13-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The river that ran through the town centre was widened.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-14" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 15: Khu công nghiệp</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Khu công nghiệp cũ ở phía nam đã được chuyển thành một khu dân cư."</p>
+                    <textarea id="q14-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="14">Nộp bài</button>
+                    <div id="q14-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The old industrial area in the south was converted into a residential area.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-15" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 16: Con đường mới</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Một con đường mới đã được xây để kết nối sân bay với trung tâm thị trấn."</p>
+                    <textarea id="q15-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="15">Nộp bài</button>
+                    <div id="q15-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>A new road was constructed to link the airport with the town centre.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-16" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 17: Cầu mới</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Một cây cầu mới đã được xây qua sông."</p>
+                    <textarea id="q16-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="16">Nộp bài</button>
+                    <div id="q16-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>A new bridge was built over the river.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-17" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 18: Công viên</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Công viên ở phía tây đã được mở rộng."</p>
+                    <textarea id="q17-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="17">Nộp bài</button>
+                    <div id="q17-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The park in the west was extended.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-18" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 19: Trường học</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Một trường học mới đã được xây dựng gần khu dân cư."</p>
+                    <textarea id="q18-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="18">Nộp bài</button>
+                    <div id="q18-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>A new school was built near the residential area.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-19" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 20: Tòa nhà cũ</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Các tòa nhà cũ ở phía đông đã bị phá dỡ."</p>
+                    <textarea id="q19-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="19">Nộp bài</button>
+                    <div id="q19-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The old buildings in the east were demolished.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-20" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 21: Khu vực cây cối</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Khu vực cây cối ở phía nam đã được chuyển thành một sân golf."</p>
+                    <textarea id="q20-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="20">Nộp bài</button>
+                    <div id="q20-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The wooded area in the south was turned into a golf course.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-21" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 22: Mở bài (3)</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu mở bài cho một bản đồ mô tả sự thay đổi của một ngôi làng từ năm 1980 đến 2020.</p>
+                    <textarea id="q21-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="21">Nộp bài</button>
+                    <div id="q21-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The maps show the changes that took place in a village between 1980 and 2020.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-22" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 23: Khu vực trồng trọt</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Khu vực trồng trọt ở phía đông đã được thay thế bằng một khu mua sắm."</p>
+                    <textarea id="q22-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="22">Nộp bài</button>
+                    <div id="q22-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The farmland in the east was replaced by a shopping complex.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-23" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 24: Sân vận động</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Một sân vận động đã được xây dựng ở phía nam, thay thế cho một hồ nước."</p>
+                    <textarea id="q23-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="23">Nộp bài</button>
+                    <div id="q23-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>A sports stadium was constructed in the south, which replaced a lake.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-24" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 25: Nhà ở mới</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Số lượng nhà ở mới đã tăng lên đáng kể ở phía tây của ngôi làng."</p>
+                    <textarea id="q24-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="24">Nộp bài</button>
+                    <div id="q24-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The number of new houses increased significantly in the western part of the village.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="final-screen" class="lesson-slide hidden">
+                <h2 class="slide-title">Hoàn Thành Bài Giảng!</h2>
+                <p class="final-message">🎉 Chúc mừng! Bạn đã hoàn thành 25 bài luyện tập Writing Task 1 Map.</p>
+                <button id="restart-lesson-button" class="button restart-button w-full mt-8">Học Lại Bài Giảng</button>
+            </div>
+        </div>
+
+        <div class="flex justify-between items-center mt-8">
+            <button id="prev-slide-button" class="button lesson-nav-button" disabled>Câu trước</button>
+            <span id="slide-indicator" class="text-lg font-semibold text-gray-700">Slide 1 / 26</span>
+            <button id="next-slide-button" class="button lesson-nav-button">Câu tiếp theo</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.lesson-slide');
+        const prevButton = document.getElementById('prev-slide-button');
+        const nextButton = document.getElementById('next-slide-button');
+        const slideIndicator = document.getElementById('slide-indicator');
+        const restartLessonButton = document.getElementById('restart-lesson-button');
+        const totalLessonSlides = slides.length;
+        
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.add('hidden');
+                if (i === index) {
+                    slide.classList.remove('hidden');
+                }
+            });
+
+            prevButton.disabled = (index === 0);
+            
+            if (index < totalLessonSlides - 1) {
+                nextButton.classList.remove('hidden');
+                nextButton.disabled = false;
+                slideIndicator.textContent = `Slide ${index + 1} / ${totalLessonSlides - 1}`;
+            } else {
+                nextButton.classList.add('hidden');
+                slideIndicator.textContent = `Hoàn thành!`;
+            }
+        }
+
+        prevButton.addEventListener('click', () => {
+            if (currentSlideIndex > 0) {
+                currentSlideIndex--;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        nextButton.addEventListener('click', () => {
+            if (currentSlideIndex < totalLessonSlides - 1) {
+                currentSlideIndex++;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        restartLessonButton.addEventListener('click', () => {
+            currentSlideIndex = 0;
+            showSlide(currentSlideIndex);
+            document.querySelectorAll('textarea').forEach(textarea => {
+                textarea.value = '';
+                textarea.disabled = false;
+            });
+            document.querySelectorAll('.submit-button').forEach(button => {
+                button.disabled = false;
+            });
+            document.querySelectorAll('.correct-answer-box').forEach(answerBox => {
+                answerBox.style.display = 'none';
+            });
+        });
+
+        document.querySelectorAll('.submit-button').forEach(button => {
+            button.addEventListener('click', (e) => {
+                const quizId = e.target.dataset.quizId;
+                const answerBox = document.getElementById(`q${quizId}-correct-answer`);
+                answerBox.style.display = 'block';
+                e.target.disabled = true;
+                document.getElementById(`q${quizId}-answer`).disabled = true;
+            });
+        });
+
+        showSlide(currentSlideIndex);
+    </script>
+</body>
+</html>
